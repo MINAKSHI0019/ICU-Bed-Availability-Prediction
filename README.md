@@ -1,4 +1,10 @@
 # ICU Bed Availability Prediction — Research Prototype
+## Live Application
+
+[![Launch App](https://img.shields.io/badge/Streamlit-Launch_App-FF4B4B?logo=streamlit&logoColor=white)](https://icu-bed-availability-prediction.streamlit.app/)
+
+Explore the interactive healthcare analytics dashboard, admission-level predictions, probability distributions and machine learning model evaluation.
+
 
 An educational machine learning project using emergency patient encounter data to estimate whether an encounter ends within 24 hours of arrival. This is a proxy for short stays, not actual ICU bed availability. The dataset has no ICU admission, current occupancy, or forecast snapshot. Encounter endings may include transfers or deaths. Do not use for clinical decisions.
 
