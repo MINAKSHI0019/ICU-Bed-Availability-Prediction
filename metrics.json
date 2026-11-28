@@ -1,0 +1,53 @@
+{
+  "raw_rows": 4120,
+  "exact_duplicates": 80,
+  "conflicting_id_rows_removed": 80,
+  "usable_rows": 3960,
+  "positive_rows": 182,
+  "split_sizes": [
+    2376,
+    792,
+    792
+  ],
+  "cleaned_missing": {
+    "age": 20,
+    "triage_level": 0,
+    "heart_rate": 228,
+    "resp_rate": 337,
+    "bp_systolic": 168,
+    "spo2": 20,
+    "temperature": 0,
+    "gcs_score": 19,
+    "lactate": 869,
+    "creatinine": 262,
+    "comorbidity_count": 0,
+    "gender": 0,
+    "arrival_mode": 213
+  },
+  "models": {
+    "Logistic regression": {
+      "validation_average_precision": 0.35407227571090893
+    },
+    "Random forest": {
+      "validation_average_precision": 0.34241726006860806
+    }
+  },
+  "selected": "Logistic regression",
+  "test_prevalence": 0.050505050505050504,
+  "test_roc_auc": 0.8382313829787235,
+  "test_average_precision": 0.29255443218687216,
+  "test_brier": 0.04269967209989792,
+  "baseline_brier": 0.04798900905803262,
+  "test_precision_at_0.5": 1.0,
+  "test_recall_at_0.5": 0.025,
+  "confusion_matrix": [
+    [
+      752,
+      0
+    ],
+    [
+      39,
+      1
+    ]
+  ]
+}
