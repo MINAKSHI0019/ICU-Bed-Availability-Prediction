@@ -27,14 +27,16 @@ The trained model is included; the dashboard can run without the original datase
 Original hackathon CSV is intentionally excluded. Do not publish patient-level data or trained artifacts unless the dataset terms and privacy permissions allow it. The included model is for local educational use; remove it from public uploads if permission is unclear. Demo rows are fictional. No external clinical validation has been performed.
 ## Dashboard Preview
 
-### Prediction Dashboard
+### 1. Prediction Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### Probability Distribution and Predictions
+### 2. Probability Distribution and Prediction Categories
 ![Predictions](screenshots/predictions.png)
 
-### Individual Admission Form
+### 3. Individual Admission Form
 ![Patient Input](screenshots/patient_input.png)
 
-### Model Evaluation
-![Model Evaluation](screenshots/model_evaluation.png)
+### 4. Model Evaluation
+![Model Evaluation 1](screenshots/model_evaluation1.png)
+
+![Model Evaluation 2](screenshots/model_evaluation2.png)
